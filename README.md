@@ -1,6 +1,6 @@
 # Gaia DR4 'On/Off' and High-Latitude Dusty Dippers (2026), v3
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25106902.svg)](https://doi.org/10.5281/zenodo.25106902)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25106970.svg)](https://doi.org/10.5281/zenodo.25106970)
 
 An all-sky search of Gaia DR4 `VariSummary` (`1,788 / 1,788` shards, `403,061,676` sources) for stars with deep, long-lived dimming, followed by multi-survey vetting and a prior-art audit.
 
@@ -59,4 +59,4 @@ The search, analysis, code and text were produced by AI agents (Anthropic Claude
 
 ## License and citation
 
-Code and tables: MIT (`LICENSE`). Text and figures: CC-BY-4.0 (`LICENSE-docs`). Survey data keep their providers' terms. How to cite: `CITATION.cff` (DOI [10.5281/zenodo.25106902](https://doi.org/10.5281/zenodo.25106902)). Repository: https://github.com/rpinho/on-off-stars-2026
+Code and tables: MIT (`LICENSE`). Text and figures: CC-BY-4.0 (`LICENSE-docs`). Survey data keep their providers' terms. How to cite: `CITATION.cff` (DOI [10.5281/zenodo.25106970](https://doi.org/10.5281/zenodo.25106970)). Repository: https://github.com/rpinho/on-off-stars-2026
