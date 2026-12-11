@@ -1,0 +1,40 @@
+utc,service,url,http_code,bytes,outcome,note
+2026-12-11T19:39:01Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,200,166,OK,
+2026-12-11T19:39:02Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,93,OK,
+2026-12-11T19:39:02Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,93,OK,
+2026-12-11T19:39:02Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,46,OK,
+2026-12-11T19:39:22Z,VizieR:B/vsx/vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=52.350922+-35.241474&-c.rs=60&-out.max=50&-out=Name%2CType%2Cmax%2Cmin%2CPeriod&-out.add=_r&-sort=_r,200,1326,OK,
+2026-12-11T19:40:02Z,VizieR:II/366/catv2021,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:40:44Z,VizieR:II/366/catv2021,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:41:28Z,VizieR:J/ApJS/249/18/table2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:42:09Z,VizieR:J/ApJS/249/18/table2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:42:54Z,VizieR:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:43:35Z,VizieR:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:44:19Z,VizieR:J/AJ/156/241/table4,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:45:01Z,VizieR:J/AJ/156/241/table4,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:45:45Z,VizieR:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:46:08Z,VizieR:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasi-ii&-c=52.350922+-35.241474&-c.rs=15&-out.max=50&-out=Name%2Ctau&-out.add=_r&-sort=_r,200,2183,OK,
+2026-12-11T19:46:32Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=52.350922+-35.241474&-c.rs=15&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1326,OK,
+2026-12-11T19:46:43Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,503,1151,HTTP_ERR,
+2026-12-11T19:47:26Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,200,38,OK,
+2026-12-11T19:48:41Z,GSA_alerts_index,https://gsaweb.ast.cam.ac.uk/alerts/alerts.csv,,0,EXC,"ConnectTimeout: HTTPSConnectionPool(host='gsaweb.ast.cam.ac.uk', port=443): Max retries exceeded with url: /alerts/alerts.csv (Caused by ConnectTimeoutError(<HTTPSCon"
+2026-12-11T19:49:58Z,GSA_alerts_index,https://gsaweb.ast.cam.ac.uk/alerts/alerts.csv,,0,EXC,"ConnectTimeout: HTTPSConnectionPool(host='gsaweb.ast.cam.ac.uk', port=443): Max retries exceeded with url: /alerts/alerts.csv (Caused by ConnectTimeoutError(<HTTPSCon"
+2026-12-11T19:50:02Z,ALeRCE_objects,https://api.alerce.online/ztf/v1/objects/?ra=52.351141&dec=-35.241497&radius=5,200,108,OK,
+2026-12-11T19:50:03Z,Zenodo_search,https://zenodo.org/api/records?q=%224860968432844716544%22&size=20,200,451,OK,
+2026-12-11T19:50:04Z,Zenodo_search,https://zenodo.org/api/records?q=%22Gaia+DR3+4860968432844716544%22&size=20,200,460,OK,
+2026-12-11T19:50:05Z,Zenodo_search,https://zenodo.org/api/records?q=%22Gaia+DR4+4860968432844716544%22&size=20,200,460,OK,
+2026-12-11T19:50:08Z,Zenodo_search,https://zenodo.org/api/records?q=%22J032924.25-351429.3%22&size=20,200,451,OK,
+2026-12-11T19:50:09Z,Zenodo_search,https://zenodo.org/api/records?q=%2252.351+-35.241%22&size=20,200,446,OK,
+2026-12-11T19:50:11Z,Zenodo_search,https://zenodo.org/api/records?q=%22J032924%22&size=20,200,439,OK,
+2026-12-11T19:50:13Z,Zenodo_search,https://zenodo.org/api/records?q=%2203%3A29%3A24+-35%3A14%3A29%22&size=20,200,450,OK,
+2026-12-11T19:50:17Z,arXiv_api,https://export.arxiv.org/api/query?search_query=all%3A%224860968432844716544%22&max_results=20,200,728,OK,
+2026-12-11T19:50:21Z,arXiv_api,https://export.arxiv.org/api/query?search_query=all%3A%22J032924.25-351429.3%22&max_results=20,200,728,OK,
+2026-12-11T19:50:21Z,OpenAlex_gate,https://api.openalex.org/works?search=Boyajian+star+dimming&per-page=1,429,836,HTTP_ERR,
+2026-12-11T19:50:23Z,OpenAlex_gate,https://api.openalex.org/works?search=Boyajian+star+dimming&per-page=1,429,836,HTTP_ERR,
+2026-12-11T19:50:26Z,GitHub_code_search,https://api.github.com/search/code?q=4860968432844716544,401,120,HTTP_ERR,
+2026-12-11T19:50:26Z,GitHub_repositories_search,https://api.github.com/search/repositories?q=4860968432844716544,200,55,OK,
+2026-12-11T19:50:27Z,GitHub_issues_search,https://api.github.com/search/issues?q=4860968432844716544,200,79,OK,
+2026-12-11T19:50:27Z,GitHub_commits_search,https://api.github.com/search/commits?q=4860968432844716544,200,55,OK,
+2026-12-11T19:50:28Z,TNS_search,https://www.wis-tns.org/api/get/search,401,43,HTTP_ERR,
+2026-12-11T19:50:28Z,ADS_search,https://api.adsabs.harvard.edu/v1/search/query?q=4860968432844716544,401,52,HTTP_ERR,
+2026-12-11T19:50:29Z,Lasair_cone,https://lasair-ztf.lsst.ac.uk/api/cone/,401,58,HTTP_ERR,

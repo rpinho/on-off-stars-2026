@@ -1,0 +1,39 @@
+utc,service,url,http_code,bytes,outcome,note
+2026-12-11T20:24:26Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,98,OK,
+2026-12-11T20:25:06Z,VizieR_gate:B/vsx/vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:25:48Z,VizieR_gate:B/vsx/vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:26:20Z,VizieR_gate:II/366/catv2021,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-out.max=1&-out=ASASSN-V%2CType%2CRAJ2000%2CDEJ2000,200,2153,OK,
+2026-12-11T20:26:34Z,VizieR_gate_cone:II/366/catv2021,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=332.841030+-29.162400&-c.rs=5&-out.max=50&-out=ASASSN-V%2CType&-out.add=_r&-sort=_r,200,754,OK,
+2026-12-11T20:27:14Z,VizieR_gate:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:27:18Z,VizieR_gate:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable3&-out.max=1&-out=ID%2CPer-g%2CPer-r%2CRAJ2000%2CDEJ2000,200,2277,OK,
+2026-12-11T20:27:58Z,VizieR_gate_cone:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:28:40Z,VizieR_gate_cone:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:29:23Z,VizieR_gate:J/ApJS/249/18/table2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:29:36Z,VizieR_gate:J/ApJS/249/18/table2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-out.max=1&-out=ID%2CType%2CPer%2CRAJ2000%2CDEJ2000,200,1327,OK,
+2026-12-11T20:29:50Z,VizieR_gate:J/AJ/156/241/table4,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241%2Ftable4&-out.max=1&-out=ATOID%2CClass%2CRAJ2000%2CDEJ2000,200,1327,OK,
+2026-12-11T20:30:30Z,VizieR_gate:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:31:12Z,VizieR_gate:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:31:28Z,VizieR_gate:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-out.max=1&-out=Name%2CRAJ2000%2CDEJ2000,200,2033,OK,
+2026-12-11T20:31:48Z,VizieR_gate_cone:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=103.818923+-0.510800&-c.rs=5&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,2021,OK,
+2026-12-11T20:31:57Z,Gaia_TAP_science_alerts_gate,https://gea.esac.esa.int/tap-server/tap/sync,503,1151,HTTP_ERR,
+2026-12-11T20:32:16Z,Gaia_TAP_science_alerts_gate,https://gea.esac.esa.int/tap-server/tap/sync,200,74,OK,
+2026-12-11T20:32:31Z,Gaia_TAP_science_alerts,https://gea.esac.esa.int/tap-server/tap/sync,200,74,OK,
+2026-12-11T20:32:45Z,Gaia_TAP_gaia_source,https://gea.esac.esa.int/tap-server/tap/sync,200,3940,OK,
+2026-12-11T20:32:47Z,Zenodo_search_gate,https://zenodo.org/api/records?q=%226808071240643214976%22&size=5,200,10128,OK,
+2026-12-11T20:32:56Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=277.381243+%2B33.978007&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1327,OK,
+2026-12-11T20:33:03Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=156.445031+%2B27.054488&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1327,OK,
+2026-12-11T20:33:12Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=243.938839+-72.022705&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,759,OK,
+2026-12-11T20:33:24Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=292.026702+%2B63.279853&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1958,OK,
+2026-12-11T20:33:30Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=269.457380+-7.887495&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1327,OK,
+2026-12-11T20:34:10Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:34:52Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:35:36Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T20:36:10Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=258.533834+-54.267712&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1327,OK,
+2026-12-11T20:36:13Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=250.815893+-60.127490&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1956,OK,
+2026-12-11T20:36:25Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=179.068516+-69.830756&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1956,OK,
+2026-12-11T20:36:39Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=285.169921+%2B32.444922&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,761,OK,
+2026-12-11T20:36:51Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=280.172384+-39.864976&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1327,OK,
+2026-12-11T20:36:53Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=225.104402+-66.235533&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,759,OK,
+2026-12-11T20:36:59Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=218.705845+-39.555334&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1956,OK,
+2026-12-11T20:37:01Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=52.350922+-35.241474&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1955,OK,
+2026-12-11T20:37:03Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=239.094219+-64.403983&-c.rs=15.0&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1956,OK,

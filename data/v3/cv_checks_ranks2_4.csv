@@ -1,0 +1,69 @@
+target,check,catalogue,http_status,status,detail
+Rank2,footprint,eRASS1_German_half(l>180),,OUT,l=25.16 b=-38.65
+Rank2,xray,ROSAT_2RXS,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank2,xray,RASS_BSC,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank2,xray,RASS_FSC,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank2,xray,4XMM-DR13,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,XMMSL2_slew,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,XMMSL3_slew,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,Swift_2SXPS,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,Chandra_CSC2.0,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,Chandra_CSC2.1,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank2,xray,eRASS1_main,,NOT_COVERED,target outside eRASS1-DE footprint (l<180)
+Rank2,xray,eRASS1_hard,,NOT_COVERED,target outside eRASS1-DE footprint (l<180)
+Rank2,uv,GALEX_GUVcat_AIS,200,MATCH_2,"=------,II_335_galex_ais:=----------; =0.364,II_335_galex_ais:=316.125398"
+Rank2,uv,GALEX_GR6/7,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank2,uv,GALEX_GR6/7_MIS,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank2,spectra,LAMOST_DR5_LRS,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank2,spectra,LAMOST_DR4,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank2,spectra,6dFGS,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank2,spectra,RAVE_DR6,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank2,spectra,GALAH_DR3,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank2,spectra,Gaia_DR3_RVS_mean,200,MATCH_2,"=-----,I_355_gaiadr3:=-------------------; =0.018,I_355_gaiadr3:=6808071240643214976"
+Rank2,coverage,HEASARC_xmmmaster_r30am,200,NO_POINTINGS,
+Rank2,coverage,HEASARC_chanmaster_r30am,200,NO_POINTINGS,
+Rank2,coverage,HEASARC_swiftmastr_r30am,200,POINTINGS_2,"[{'name': 'J2103.4-2205', 'xrt_exposure': 82.732, 'uvot_exposure': 80.695, 'start_time': 58757.6922569444, 'sep_arcmin': 18.02367857260471}, {'name': 'J2103.5-2155', 'xrt_exposure': 80.224, 'uvot_exposure': 79.183, 'start_time': 58757.6189467593, 'sep_arcmin': 24.747168435659532}]"
+Rank2,coverage,HEASARC_rosmaster_r60am,200,NO_POINTINGS,
+Rank2,coverage,HEASARC_numaster_r30am,200,POINTINGS_1,"[{'name': 'SWIFT_J2103d3m2144', 'time': 59860.9557, 'sep_arcmin': 29.937076497837264}]"
+Rank2,xray,Chandra_CSC2.1_conesearch_30as,200,NO_SOURCE_WITHIN_30as,
+Rank2,uv_coverage,MAST_CAOM_GALEX_tiles(sep<0.55deg),200,TILES_2,"[{'obs_id': '6379817456386441216', 'filters': 'NUV', 't_exptime': 371.05, 'sep_deg': 0.21154004593993966}, {'obs_id': '6379817456386441216', 'filters': 'FUV', 't_exptime': 178.0, 'sep_deg': 0.21154004593993966}]"
+Rank2,spectra,SDSS_DR18_SpecObj_5as,200,NO_SPECTRUM,"specobjid,ra,dec,class,subclass,z,survey"
+Rank2,spectra,Gaia_DR4_RVS_radial_velocity(bundle),local,NO_RVS_MEAN_RV,"rv=[nan], rv_nb_transits=[nan]"
+Rank2,spectra,"Gaia_DR4_ESP-ELS_ew_halpha(XP,bundle)",local,HALPHA_EMISSION_INDICATED,ew_espels_halpha=-0.515 nm (negative=emission; photospheric absorption for F/G ~ +0.2-0.3 nm); spectraltype_espels=G; teff_gspphot=5686; logg=3.94; radius_flame=1.64; lum_flame=2.56
+Rank4,footprint,eRASS1_German_half(l>180),,IN,l=284.70 b=10.83
+Rank4,xray,ROSAT_2RXS,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank4,xray,RASS_BSC,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank4,xray,RASS_FSC,200,NO_SOURCE_WITHIN_60as,tables=1
+Rank4,xray,4XMM-DR13,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,XMMSL2_slew,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,XMMSL3_slew,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,Swift_2SXPS,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,Chandra_CSC2.0,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,Chandra_CSC2.1,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,eRASS1_main,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,xray,eRASS1_hard,200,NO_SOURCE_WITHIN_30as,tables=1
+Rank4,uv,GALEX_GUVcat_AIS,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank4,uv,GALEX_GR6/7,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank4,uv,GALEX_GR6/7_MIS,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank4,spectra,LAMOST_DR5_LRS,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank4,spectra,LAMOST_DR4,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank4,spectra,6dFGS,200,NO_SOURCE_WITHIN_10as,tables=1
+Rank4,spectra,RAVE_DR6,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank4,spectra,GALAH_DR3,200,NO_SOURCE_WITHIN_5as,tables=1
+Rank4,spectra,Gaia_DR3_RVS_mean,200,MATCH_2,"=-----,I_355_gaiadr3:=-------------------; =0.012,I_355_gaiadr3:=5362426995896831104"
+Rank4,coverage,HEASARC_xmmmaster_r30am,200,NO_POINTINGS,
+Rank4,coverage,HEASARC_chanmaster_r30am,200,NO_POINTINGS,
+Rank4,coverage,HEASARC_swiftmastr_r30am,200,NO_POINTINGS,
+Rank4,coverage,HEASARC_rosmaster_r60am,200,NO_POINTINGS,
+Rank4,coverage,HEASARC_numaster_r30am,200,NO_POINTINGS,
+Rank4,xray,Chandra_CSC2.1_conesearch_30as,200,NO_SOURCE_WITHIN_30as,
+Rank4,uv_coverage,MAST_CAOM_GALEX,EXC,UNVERIFIED,"HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=90)"
+Rank4,spectra,SDSS_DR18_SpecObj_5as,200,NO_SPECTRUM,"specobjid,ra,dec,class,subclass,z,survey"
+Rank4,spectra,Gaia_DR4_RVS_radial_velocity(bundle),local,NO_RVS_MEAN_RV,"rv=[nan], rv_nb_transits=[nan]"
+Rank4,spectra,"Gaia_DR4_ESP-ELS_ew_halpha(XP,bundle)",local,HALPHA_NEUTRAL/FILLED,ew_espels_halpha=+0.008 nm (negative=emission; photospheric absorption for F/G ~ +0.2-0.3 nm); spectraltype_espels=F; teff_gspphot=5424; logg=3.71; radius_flame=2.18; lum_flame=3.69
+Rank2,uv_coverage,GUVcat_AIS_nearest_source_15am,200,UNVERIFIED,catalogue error/unknown
+Rank2,spectra,Gaia_DR3_mean_RV,200,UNVERIFIED,catalogue error/unknown
+Rank4,uv_coverage,GUVcat_AIS_nearest_source_15am,200,UNVERIFIED,catalogue error/unknown
+Rank4,spectra,Gaia_DR3_mean_RV,200,UNVERIFIED,catalogue error/unknown
+Rank2,uv_interpretation,NUV_expectation,calc,NO_NOVALIKE_UV_EXCESS,"Observed GUVcat NUV=20.94+/-0.12, FUV undetected (AIS, 178 s). Photosphere Teff~5700K, V~14.95: NUV-V~+6.0-6.5 + A_NUV~8.0*E(B-V)=0.36 => NUV_phot~21.3-21.8; observed at most ~0.4-0.9 mag brighter. A nova-like (high or low state, WD/disc-dominated UV, NUV-G~-1..+1) at G~14.7 would be NUV~14-16, i.e. >=5 mag brighter than observed."
+Rank4,uv_interpretation,NUV_expectation,calc,UNCONSTRAINED_NO_GALEX_COVERAGE,"Position outside GALEX AIS tiles (nearest GUVcat source >10 arcmin). A nova-like at G~16.5 with A_NUV~1.3 would be NUV~16.5-18.5, easily detectable; a Swift/UVOT UVW2 snapshot or archival SkyMapper u/v would discriminate."

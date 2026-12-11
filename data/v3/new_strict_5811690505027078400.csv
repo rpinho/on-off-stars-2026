@@ -1,0 +1,112 @@
+field,value
+source_id,5811690505027078400
+ra,258.80031161369726
+dec,-68.06194617470274
+l,323.7973933067932
+b,-16.702986129801303
+parallax,8.35440716481312
+parallax_error,0.0311591
+parallax_over_error,268.12094
+tentative_parallax_bias,-0.055837151023396814
+pmra,-61.99781992961373
+pmdec,-71.31221962613449
+ruwe,0.97209036
+ipd_frac_multi_peak,0
+ipd_gof_harmonic_amplitude,0.032311503
+phot_g_mean_mag,16.357956
+phot_bp_mean_mag,17.846918
+phot_rp_mean_mag,15.125254
+bp_rp,2.7216644
+distance_gspphot,118.9571
+radial_velocity,-11.228917
+phot_variable_flag,VARIABLE
+phot_variable_best_class,SOLARLIKE
+classprob_dsc_combmod_star,1.0
+plx_corr_mas,8.4102
+d_edsd_pc,118.9
+d_edsd_16,118.5
+d_edsd_84,119.4
+abs_z_pc,13.4
+abs_z_16_84,13.3-13.5
+M_G_noext,10.98
+v_tan_kms,53.2
+ep_bundled_vs_live_max_abs_dmag,9.490966803582523e-07
+ep_bundled_vs_live_n_matched,199
+ep_n_g,199
+ep_g_median,16.27
+ep_g_mad,0.248
+ep_g_min,15.880000114440918
+ep_g_max,17.424999237060547
+ep_g_range,1.5449999570846558
+ep_g_trim_5_95,0.9269999861717224
+ep_g_skew,1.169
+ep_span_yr,5.29
+dBPRP_dG_theilsen,0.25200000405311584
+dBPRP_dG_ts_ci95,"[0.214,0.287]"
+dBPRP_dG_boot_16_84,"[0.230,0.271]"
+n_colour_transits,186
+bprp_bright_quartile,2.712
+bprp_faint_quartile,2.874
+g_baseline_p20,16.095
+dip_threshold_mag,16.595
+n_dip_groups,9
+dips,"2015.73-2015.73 (1 tr, peak +0.51); 2015.92-2015.93 (4 tr, peak +0.54); 2016.10-2016.10 (2 tr, peak +0.86); 2016.20-2016.20 (1 tr, peak +0.65); 2016.52-2016.57 (7 tr, peak +0.93); 2018.38-2018.42 (12 tr, peak +1.33); 2018.58-2018.58 (2 tr, peak +0.61); 2018.66-2018.66 (2 tr, peak +0.71); 2019.14-2019.14 (1 tr, peak +0.60)"
+fov_pairs_n,76
+fov_pairs_gt5sig,47
+fov_pairs_median_absdG,0.0338
+fov_pairs_median_z,7.79
+fov_comparison_baseline,comparison stars 4/1064 (0.4%) >5 sigma (referee R4)
+dr4_vari_summary,row present; in_vari_classifier_result=True; in_vari_classifier_feature=True; in_vari_gvd_classifier_feature=True; in_vari_unsupervised=True; in_vari_short_timescale=True; in_vari_rotation_modulation=True; in_vari_flaring_star=True
+dr4_vari_classifier_result,"Ovr: best=nan (nan); top: prob_yso=0.123,prob_solarlike=0.013,prob_other=0.002"
+dr4_vari_rotation_modulation,num_segments=24; best_rotation_period=2.709274493260416; best_rotation_period_error=0.19944826; best_rotation_period_fap=0.0003789394414230208; max_fit_amplitude=0.25898296
+dr4_vari_short_timescale,amplitude_estimate=0.9353215; number_of_fov_transits=199; variogram_num_points=1; variogram_char_timescales=(0.176); frequency=39.99359893798828
+dr4_vari_flaring_star,"1 row(s): solution_id=375733909536726933; source_id=5811690505027078400; num_segments=24; segments_start_time=(1783.3431274343493, 1887.23927648791, 2002.6491877634166, 2062.38909660091, 2094.6941816531203, 2161.6310405131767, 2263.4629431763847, 2539.4187691865, 2587.0340035491304, 2639.6423967413784, 2678.303284096595, 2780.8087667639197, 2852.754793107574, 2914.512272208327, 2962.2090275773717,"
+dr4_vari_yso,no row
+dr4_vari_eclipsing_binary,no row
+dr4_vari_long_period_variable,no row
+dr4_vari_agn,no row
+dr4_vari_compact_companion,no row
+dr4_vari_unsupervised,"1 row(s): solution_id=375733909536726933; source_id=5811690505027078400; model_name=VADE_FAINT; latent_coordinates=(1.5752784, 2.4518585, 1.226528, -1.1809555, -0.004215384, -0.30939916, -0.1888136, 0.091361575, -0.6872146, -0.049179494, -0.22342876, 0.41903123, 0.001184349, -0.64141715, 1.2245294E-4, -0.9073923, -0.13914374, -9.185261E-4); latent_coordinates_error=(0.22530872, 0.14005482, 0.22979"
+dr4_science_alerts,no row
+dr4_spurious_signal,1 row(s): solution_id=3.757339095367269e+17; source_id=5.811690505027078e+18; phot_g_n_obs=199.0; phot_g_freq=0.0012522019; phot_g_freq_ampl=0.46527612; phot_g_freq_sde=24.685322; phot_g_freq_fap=-20.949331; phot_g_n_obs_common_xp=185.0
+dr4_nss_two_body_orbit,no row
+dr4_nss_acceleration_astro,no row
+dr4_nss_non_linear_spectro,no row
+dr4_vari_rad_vel_statistics,no row
+n_neighbours_lt15as,5
+neighbours_lt15as,"5811690505031744768 G=21.39 @0.47"" (flux ratio 0.010); 5811690500725834240 G=20.17 @8.83"" (flux ratio 0.030); 5811690505027078656 G=17.76 @9.40"" (flux ratio 0.275); 5811690500725840896 G=19.98 @9.45"" (flux ratio 0.036); 5811690505022124416 G=21.16 @14.65"" (flux ratio 0.012)"
+allwise,J171512.14-680342.4
+W1,11.715
+W2,11.145
+W3,10.441
+W3snr,16.0
+W4,8.754
+W4snr,1.2
+W1-W2,0.57
+Ks-W3,1.842
+allwise_cc_flags,dd00
+allwise_ph_qual,AAAU
+J,13.228
+H,12.615
+Ks,12.283
+neowise_n_visits,21
+neowise_W1_range,0.128
+neowise_W1_median,11.802
+neowise_W2_range,0.262
+asassn_cone_rows,[]
+simbad_main_id,Gaia DR3 5811690505027078400
+simbad_otype,PM*
+simbad_sp_type,
+simbad_nbref,1
+simbad_sep_as,1.65
+simbad_identifiers,Gaia DR3 5811690505027078400
+simbad_all_otypes,"*,PM*"
+simbad_bibcodes,UNVERIFIED (ERR_HTTP_400)
+status_gaia_source,OK
+status_gaia_ep_live,OK
+status_gaia_ep_source,live CDN
+status_allwise,OK
+status_neowise,OK
+status_asassn_cone,OK
+status_ztf_snad,N/A (dec=-68.1 below ZTF limit)
+status_simbad,OK

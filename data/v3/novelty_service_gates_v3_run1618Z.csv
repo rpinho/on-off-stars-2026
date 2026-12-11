@@ -1,0 +1,16 @@
+utc,service,positive_control_ok,detail
+2026-12-11T16:18:11Z,SIMBAD_CfA_TAP_cone,True,OK; rows=1
+2026-12-11T16:19:24Z,VSX_B/vsx/vsx,True,"first-row control at 0.00006,-75.86906: OK, rows=1, Gaia DR3 4685168858707787776 L"
+2026-12-11T16:19:30Z,ASASSN_II/366/catv2021,False,malformed first-row reply IndexError
+2026-12-11T16:19:37Z,Chen2020_J/ApJS/249/18/table3,False,malformed first-row reply IndexError
+2026-12-11T16:19:46Z,Chen2020_J/ApJS/249/18/table2,True,"first-row control at 0.00056,+62.10163: OK, rows=1, ZTFJ000000.13+620605.8 BYDra"
+2026-12-11T16:19:51Z,ATLAS_Heinze2018_J/AJ/156/241/table4,True,"first-row control at 108.63314,-13.38661: OK, rows=2, J108.6331-13.3866 dubious"
+2026-12-11T16:19:53Z,Marton2016_J/MNRAS/458/3479/clasi-ii,True,"first-row control at 104.31861,-0.55856: OK, rows=1, J065716.46-003330.8 "
+2026-12-11T16:19:57Z,Marton2016_J/MNRAS/458/3479/clasiii,True,"first-row control at 103.81892,-0.51080: OK, rows=1, J065516.54-003038.8 "
+2026-12-11T16:20:31Z,Gaia_DR4_science_alerts,True,"OK; rows=2 [{'source_id': 2032454944878107008, 'name': 'Gaia16aye'}, {'source_id': 387544008745199360, 'name': 'Gaia19cyj'}]"
+2026-12-11T16:21:54Z,archive_zenodo_24912343,True,from archive_scan_status.csv
+2026-12-11T16:21:54Z,archive_zenodo_25029512,True,from archive_scan_status.csv
+2026-12-11T16:21:54Z,archive_zenodo_24943347,True,from archive_scan_status.csv
+2026-12-11T16:21:54Z,archive_skydex,True,from archive_scan_status.csv
+2026-12-11T16:21:54Z,archive_github_landscape,True,134 repos found by unauthenticated repo search; 8 not fully scanned (Ashok93/gaia-dr4-research PARTIAL (1 unreadable members); CalebLammers/GaiaForecasts UNVERIFIED (repo too large: 449101 KB); IvS-KULeuven/gdor_catalogue_gaia_dr4 PARTIAL (60 unreadable members); RajveerKapoor/aliens UNVERIFIED (rep
+2026-12-11T16:21:55Z,Zenodo_search_api,True,OK; control query for Rank 2 must return record 25029512

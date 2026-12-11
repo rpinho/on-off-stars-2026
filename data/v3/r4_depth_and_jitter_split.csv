@@ -1,0 +1,2 @@
+n_transits,G_median,G_min,G_max,deepest_below_median,deepest_epoch_yr,peak_to_peak,brightest_above_median,pairs_in_dip,pairs_in_dip_gt5sig,pairs_out_dip,pairs_out_dip_gt5sig
+120,16.283,15.93,17.606,1.323,2019.04,1.676,0.353,9,5,27,12

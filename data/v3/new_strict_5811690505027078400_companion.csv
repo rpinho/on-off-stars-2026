@@ -1,0 +1,2 @@
+target,companion,companion_sep_as,companion_G,companion_n,companion_g_p5_p95,n_matched_scans,corr_target_companion_G,n_target_dip_transits_ge0p5,companion_dev_in_target_dips_median,companion_dev_in_target_dips_maxabs,asassn_v3_note
+5811690505027078400,5811690505026748928,18.45,12.964,195,0.0124,190,0.02,32,0.0004,0.0062,"no V3 entry within 10"" of target; nearest V3 star AV3_171509.55-680354.6 is the companion (18.4"", same pm) -> ASAS-SN photometry of target not separable (blend)"

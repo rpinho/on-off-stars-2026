@@ -1,0 +1,16 @@
+item,state,G,dist,d_pc,ext,A_G,M_G,sep_as,nb_G,flux_ratio
+rank3_M_G,bright_state_G_p05,15.473,d16,2854.6,A_G_SFD,0.649,2.55,,,
+rank3_M_G,bright_state_G_p05,15.473,d16,2854.6,A_G_GSPPhot,1.676,1.52,,,
+rank3_M_G,bright_state_G_p05,15.473,d50,3042.1,A_G_SFD,0.649,2.41,,,
+rank3_M_G,bright_state_G_p05,15.473,d50,3042.1,A_G_GSPPhot,1.676,1.38,,,
+rank3_M_G,bright_state_G_p05,15.473,d84,3255.8,A_G_SFD,0.649,2.26,,,
+rank3_M_G,bright_state_G_p05,15.473,d84,3255.8,A_G_GSPPhot,1.676,1.23,,,
+rank3_M_G,catalogue_G_mean,16.24,d16,2854.6,A_G_SFD,0.649,3.31,,,
+rank3_M_G,catalogue_G_mean,16.24,d16,2854.6,A_G_GSPPhot,1.676,2.29,,,
+rank3_M_G,catalogue_G_mean,16.24,d50,3042.1,A_G_SFD,0.649,3.17,,,
+rank3_M_G,catalogue_G_mean,16.24,d50,3042.1,A_G_GSPPhot,1.676,2.15,,,
+rank3_M_G,catalogue_G_mean,16.24,d84,3255.8,A_G_SFD,0.649,3.03,,,
+rank3_M_G,catalogue_G_mean,16.24,d84,3255.8,A_G_GSPPhot,1.676,2.0,,,
+rank3_M_G_range,,,,,,,+1.23 to +3.31,,,
+rank7_neighbour_lt6as,,,,,,,,5.16,20.084,0.027
+rank7_neighbour_lt6as,,,,,,,,5.28,18.74,0.093

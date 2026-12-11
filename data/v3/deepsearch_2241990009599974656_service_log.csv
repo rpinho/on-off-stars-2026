@@ -1,0 +1,44 @@
+utc,service,url,http_code,bytes,outcome,note
+2026-12-11T19:28:31Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,503,1151,HTTP_ERR,
+2026-12-11T19:28:43Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,200,168,OK,
+2026-12-11T19:28:44Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,28,OK,
+2026-12-11T19:28:44Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,28,OK,
+2026-12-11T19:28:44Z,SIMBAD_CfA_TAP,https://simbad.cfa.harvard.edu/simbad/sim-tap/sync,200,14,OK,
+2026-12-11T19:29:25Z,VizieR:B/vsx/vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:29:33Z,VizieR:B/vsx/vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=292.026702+%2B63.279853&-c.rs=60&-out.max=50&-out=Name%2CType%2Cmax%2Cmin%2CPeriod&-out.add=_r&-sort=_r,200,1325,OK,
+2026-12-11T19:29:44Z,VizieR:II/366/catv2021,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=292.026702+%2B63.279853&-c.rs=30&-out.max=50&-out=ASASSN-V%2CType%2CVmag%2CAmp%2CPer&-out.add=_r&-sort=_r,200,1325,OK,
+2026-12-11T19:29:57Z,VizieR:J/ApJS/249/18/table2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=292.026702+%2B63.279853&-c.rs=15&-out.max=50&-out=ID%2CType%2CPer%2Cgmag%2Crmag%2CgAmp%2CrAmp%2CNg%2CNr%2Clog%28FAP-g%29%2Clog%28FAP-r%29%2CR21&-out.add=_r&-sort=_r,200,1325,OK,
+2026-12-11T19:30:38Z,VizieR:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:31:19Z,VizieR:J/ApJS/249/18/table3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:32:03Z,VizieR:J/AJ/156/241/table4,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:32:45Z,VizieR:J/AJ/156/241/table4,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:33:29Z,VizieR:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:34:11Z,VizieR:J/MNRAS/458/3479/clasi-ii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:34:58Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv,,0,EXC,"ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=40)"
+2026-12-11T19:35:12Z,VizieR:J/MNRAS/458/3479/clasiii,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F458%2F3479%2Fclasiii&-c=292.026702+%2B63.279853&-c.rs=15&-out.max=50&-out=Name&-out.add=_r&-sort=_r,200,1326,OK,
+2026-12-11T19:35:21Z,Gaia_TAP,https://gea.esac.esa.int/tap-server/tap/sync,200,38,OK,
+2026-12-11T19:36:36Z,GSA_alerts_index,https://gsaweb.ast.cam.ac.uk/alerts/alerts.csv,,0,EXC,"ConnectTimeout: HTTPSConnectionPool(host='gsaweb.ast.cam.ac.uk', port=443): Max retries exceeded with url: /alerts/alerts.csv (Caused by ConnectTimeoutError(<HTTPSCon"
+2026-12-11T19:37:53Z,GSA_alerts_index,https://gsaweb.ast.cam.ac.uk/alerts/alerts.csv,,0,EXC,"ConnectTimeout: HTTPSConnectionPool(host='gsaweb.ast.cam.ac.uk', port=443): Max retries exceeded with url: /alerts/alerts.csv (Caused by ConnectTimeoutError(<HTTPSCon"
+2026-12-11T19:37:57Z,ALeRCE_objects,https://api.alerce.online/ztf/v1/objects/?ra=292.026704&dec=63.279716&radius=5,200,1248,OK,
+2026-12-11T19:37:57Z,ALeRCE_probabilities,https://api.alerce.online/ztf/v1/objects/ZTF18aavqrur/probabilities,200,53176,OK,
+2026-12-11T19:37:58Z,ALeRCE_probabilities,https://api.alerce.online/ztf/v1/objects/ZTF19abaidhx/probabilities,200,19713,OK,
+2026-12-11T19:38:00Z,Zenodo_search,https://zenodo.org/api/records?q=%222241990009599974656%22&size=20,200,451,OK,
+2026-12-11T19:38:02Z,Zenodo_search,https://zenodo.org/api/records?q=%22Gaia+DR3+2241990009599974656%22&size=20,200,460,OK,
+2026-12-11T19:38:04Z,Zenodo_search,https://zenodo.org/api/records?q=%22Gaia+DR4+2241990009599974656%22&size=20,200,460,OK,
+2026-12-11T19:38:06Z,Zenodo_search,https://zenodo.org/api/records?q=%22ZTF18aavqrur%22&size=20,200,444,OK,
+2026-12-11T19:38:08Z,Zenodo_search,https://zenodo.org/api/records?q=%22ZTF19abaidhx%22&size=20,200,444,OK,
+2026-12-11T19:38:09Z,Zenodo_search,https://zenodo.org/api/records?q=%22292.027+63.280%22&size=20,200,446,OK,
+2026-12-11T19:38:11Z,Zenodo_search,https://zenodo.org/api/records?q=%22J192806%22&size=20,200,439,OK,
+2026-12-11T19:38:13Z,Zenodo_search,https://zenodo.org/api/records?q=%2219%3A28%3A06+%2B63%3A16%3A46%22&size=20,200,452,OK,
+2026-12-11T19:38:19Z,arXiv_api,https://export.arxiv.org/api/query?search_query=all%3A%222241990009599974656%22&max_results=20,200,728,OK,
+2026-12-11T19:38:22Z,arXiv_api,https://export.arxiv.org/api/query?search_query=all%3A%22ZTF18aavqrur%22&max_results=20,200,714,OK,
+2026-12-11T19:38:26Z,arXiv_api,https://export.arxiv.org/api/query?search_query=all%3A%22ZTF19abaidhx%22&max_results=20,200,714,OK,
+2026-12-11T19:38:26Z,OpenAlex_gate,https://api.openalex.org/works?search=Boyajian+star+dimming&per-page=1,429,836,HTTP_ERR,
+2026-12-11T19:38:28Z,OpenAlex_gate,https://api.openalex.org/works?search=Boyajian+star+dimming&per-page=1,429,836,HTTP_ERR,
+2026-12-11T19:38:31Z,GitHub_code_search,https://api.github.com/search/code?q=2241990009599974656,401,120,HTTP_ERR,
+2026-12-11T19:38:31Z,GitHub_repositories_search,https://api.github.com/search/repositories?q=2241990009599974656,200,55,OK,
+2026-12-11T19:38:31Z,GitHub_issues_search,https://api.github.com/search/issues?q=2241990009599974656,200,79,OK,
+2026-12-11T19:38:32Z,GitHub_commits_search,https://api.github.com/search/commits?q=2241990009599974656,200,8360,OK,
+2026-12-11T19:38:33Z,TNS_search,https://www.wis-tns.org/api/get/search,401,43,HTTP_ERR,
+2026-12-11T19:38:33Z,ADS_search,https://api.adsabs.harvard.edu/v1/search/query?q=2241990009599974656,401,52,HTTP_ERR,
+2026-12-11T19:38:34Z,Lasair_cone,https://lasair-ztf.lsst.ac.uk/api/cone/,401,58,HTTP_ERR,

@@ -1,0 +1,677 @@
+{
+ "24912343": {
+  "title": "Six long, previously unreported dimming events in Gaia DR4 epoch photometry",
+  "creators": [
+   "Apples, Jimmy"
+  ],
+  "publication_date": "2026-12-07",
+  "version": null,
+  "files": [
+   [
+    "gaia_dr4_six_dimmings_note_v3.pdf",
+    628694,
+    "OK"
+   ],
+   [
+    "gaia_dr4_six_dimmings_v3_files.zip",
+    2602257,
+    "OK"
+   ]
+  ]
+ },
+ "25029512": {
+  "title": "Multi-Telescope Identification and Characterization of Two Extreme High-Latitude Dusty Dipping Stars in ESA Gaia DR4 and NASA SPHEREx DR1 (Gaia DR4 6808071240643214976 and 1781593361125428224)",
+  "creators": [
+   "Patel, Ronak"
+  ],
+  "publication_date": "2026-12-09",
+  "version": "1.0.0",
+  "files": [
+   [
+    "SHA256SUMS.txt",
+    579,
+    "OK"
+   ],
+   [
+    "figure_6808071240643214976_v2.png",
+    1939184,
+    "OK"
+   ],
+   [
+    "AvonLabs_DiscoveryNote_GaiaDR4_6808071240643214976.pdf",
+    2742120,
+    "OK"
+   ],
+   [
+    "AvonLabs_DiscoveryNote_GaiaDR4_1781593361125428224.pdf",
+    2668497,
+    "OK"
+   ],
+   [
+    "gaia-dr4-high-latitude-dusty-dippers-v1.0.0-verification-bundle.tar.gz",
+    2103335,
+    "OK"
+   ],
+   [
+    "figure_1781593361125428224_v2.png",
+    1956990,
+    "OK"
+   ]
+  ]
+ },
+ "24943347": {
+  "title": "Gaia DR4 Fading Stars: an all-sky search of Gaia DR4 epoch photometry for long-duration stellar dimming events",
+  "creators": [
+   "Frostbyrne"
+  ],
+  "publication_date": "2026-12-07",
+  "version": "v1.2.1",
+  "files": [
+   [
+    "Frostbyrne/gaia-dr4-fading-stars-v1.2.1.zip",
+    5879009,
+    "OK"
+   ]
+  ]
+ },
+ "25011692": {
+  "title": "A Gaia DR4 search for Boyajian's-star analogues",
+  "creators": [
+   "Frostbyrne"
+  ],
+  "publication_date": "2026-12-09",
+  "version": "v1.0.1",
+  "files": [
+   [
+    "Frostbyrne/gaia-dr4-boyajian-analogues-v1.0.1.zip",
+    10673653,
+    "OK"
+   ]
+  ]
+ },
+ "25037381": {
+  "title": "Gaia DR4 All-Sky Variable Star & Dust Dipper Discovery Pipeline",
+  "creators": [
+   "Xu, Ruizhe"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "v1.0.0",
+  "files": [
+   [
+    "Ryze-ai/gaia-dr4-allsky-variable-discovery-v1.0.0.zip",
+    15526393,
+    "OK"
+   ]
+  ]
+ },
+ "25089050": {
+  "title": "Gaia DR4 dipper census: a G-band-only artefact from close pairs, 433 orphan sources, and infrared brightening of a T Tauri dipper (AS-023)",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "1.2.2",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-dust-eruption-and-vari-audit-v1.2.2.zip",
+    2149009,
+    "OK"
+   ]
+  ]
+ },
+ "25089070": {
+  "title": "Twelve Faint-Sky Gaia DR4 Anomaly Candidates: Optical-Infrared Dusty Dippers, Long-Period Dark-Companion Orbits, and a Possible Young Star near Orion (AS-025)",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "1.3.1",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-weirdzone-v4-faint-sky-v1.3.1.zip",
+    12542003,
+    "OK"
+   ]
+  ]
+ },
+ "25082061": {
+  "title": "Gaia DR4 Epoch Photometry and ZTF Light Curves of Deep Fades and Ultracool-Dwarf Flare Candidates Absent from the Gaia Flaring-Star Table (AS-038)",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "v1.2.1",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-extreme-dippers-and-ultracool-flares-v1.2.1.zip",
+    5688813,
+    "OK"
+   ]
+  ]
+ },
+ "25082098": {
+  "title": "Blending Behind Implausible Companion Masses in Gaia DR4 Resolved Pairs, a Gaia-Only Dimming Event, and Candidate Counter-Orbiting Triples (AS-048)",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "v1.2.1",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-phantom-imbh-trap-dippers-and-3d-triples-v1.2.1.zip",
+    776931,
+    "OK"
+   ]
+  ]
+ },
+ "25089233": {
+  "title": "Space Dealer Study AS-049: A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "1.0.0",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-grey-occultation-giant-and-long-period-ebs-v1.0.0.zip",
+    5680310,
+    "OK"
+   ]
+  ]
+ },
+ "25017476": {
+  "title": "Massive Unseen Companions to M/K Dwarfs and Dusty Galactic-Plane Giants Outside the Gaia DR4 Black-Hole Catalogue (AS-044)",
+  "creators": [
+   "Russell, Sean"
+  ],
+  "publication_date": "2026-12-09",
+  "version": "v1.1.0",
+  "files": [
+   [
+    "slopdealer/space-dealer-dr4-bh-blindspot-massgap-and-dusty-giants-v1.1.0.zip",
+    4383379,
+    "OK"
+   ]
+  ]
+ },
+ "25062458": {
+  "title": "Gaia DR4 and ZTF Light Curves and Vetting Catalogs for Two Uncatalogued Aperiodic Main-Sequence Dippers",
+  "creators": [
+   "Reid, Samuel James"
+  ],
+  "publication_date": "2026-12-10",
+  "version": null,
+  "files": [
+   [
+    "vsx_submission_lightcurve.png",
+    130859,
+    "OK"
+   ],
+   [
+    "gaia_dr4_lc_4604243565955888768.csv",
+    28810,
+    "OK"
+   ],
+   [
+    "gaia_dr4_dippers_complete_archive.zip",
+    2334711,
+    "OK"
+   ],
+   [
+    "gaia_dr4_lc_781229197952319616.csv",
+    40117,
+    "OK"
+   ]
+  ]
+ },
+ "23848518": {
+  "title": "Main-sequence dippers in Gaia epoch photometry: a quality-flag filter, a DR3 null result, and pre-registered predictions for Gaia DR4",
+  "creators": [
+   "acri, antonio"
+  ],
+  "publication_date": "2026-11-01",
+  "version": "1.0",
+  "files": [
+   [
+    "fig2_followup_curves.png",
+    212169,
+    "OK"
+   ],
+   [
+    "controllo_C.csv",
+    16931,
+    "OK"
+   ],
+   [
+    "fig3_5219_gaia_asassn.png",
+    56534,
+    "OK"
+   ],
+   [
+    "fig4_5219_tess.png",
+    408606,
+    "OK"
+   ],
+   [
+    "c_vet2.py",
+    7783,
+    "OK"
+   ],
+   [
+    "c_triage.py",
+    3040,
+    "OK"
+   ],
+   [
+    "c_verdetto.py",
+    2167,
+    "OK"
+   ],
+   [
+    "C_DR4_predictions_note.pdf",
+    678292,
+    "OK"
+   ],
+   [
+    "c_dippers.py",
+    4187,
+    "OK"
+   ],
+   [
+    "c_dr4.py",
+    26643,
+    "OK"
+   ],
+   [
+    "c_vetted_dr3_6863.csv",
+    3273324,
+    "OK"
+   ],
+   [
+    "fig1_flag_artefact.png",
+    127747,
+    "OK"
+   ],
+   [
+    "c_verifica_dr4.py",
+    7585,
+    "OK"
+   ],
+   [
+    "c_xcheck.py",
+    10675,
+    "OK"
+   ],
+   [
+    "C_DR4_predictions_note.md",
+    14649,
+    "OK"
+   ],
+   [
+    "c_candidati_verdetto.csv",
+    4278,
+    "OK"
+   ]
+  ]
+ },
+ "25015554": {
+  "title": "Gaia DR4 728670102601913728 (AllWISE J102546.80+270316.3): Discovery, 15-Year Multi-Observatory Archive, and Independent Adversarial Refereeing Bundle",
+  "creators": [
+   "Jim\u00e9nez Alba, David"
+  ],
+  "publication_date": "2026-12-09",
+  "version": "1.0.0",
+  "files": [
+   [
+    "GaiaDR4_728670102601913728_zenodo_v1.0.0.zip",
+    4365431,
+    "OK"
+   ]
+  ]
+ },
+ "25040263": {
+  "title": "Gaia DR4 5714152755501738368 (1RXS J080229.6-191133): >=21-Year Nearly-Achromatic Dimming Event on an X-Ray Spectroscopic Binary \u2014 Data, Adversarial Refereeing Bundle, and RNAAS Draft",
+  "creators": [
+   "Jim\u00e9nez Alba, David"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "files": [
+   [
+    "GaiaDR4_5714152755501738368_zenodo_v1.0.0.zip",
+    982063,
+    "OK"
+   ]
+  ]
+ },
+ "25039704": {
+  "title": "Gaia DR4 1768914166695591296 (WISE J215013.66+140653.3): Isolated 111 pc K7V Dwarf with a Co-Moving, Variable 878 K Extreme Debris Disk \u2014 Data, Adversarial Refereeing Bundle, and RNAAS Draft",
+  "creators": [
+   "Jim\u00e9nez Alba, David"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "files": [
+   [
+    "GaiaDR4_1768914166695591296_zenodo_v1.0.0.zip",
+    1451888,
+    "OK"
+   ]
+  ]
+ },
+ "25040016": {
+  "title": "Gaia DR4 6308812594204740352 (WISE J150254.71-141250.4): Isolated 285 pc G7V-G8V Dwarf Hosting a Variable 691 K Extreme Debris Disk \u2014 Data, Adversarial Refereeing Bundle, and RNAAS Draft",
+  "creators": [
+   "Jim\u00e9nez Alba, David"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "files": [
+   [
+    "GaiaDR4_6308812594204740352_zenodo_v1.0.0.zip",
+    1146479,
+    "OK"
+   ]
+  ]
+ },
+ "25091968": {
+  "title": "Three deeply eclipsing cataclysmic variable candidates from Gaia DR4 and TESS",
+  "creators": [
+   "Flanagan, Raymond"
+  ],
+  "publication_date": "2026-12-11",
+  "version": null,
+  "files": [
+   [
+    "figure1.png",
+    204802,
+    "OK"
+   ],
+   [
+    "table.csv",
+    1096,
+    "OK"
+   ],
+   [
+    "figure1-data.csv",
+    17815,
+    "OK"
+   ],
+   [
+    "note.pdf",
+    211971,
+    "OK"
+   ]
+  ]
+ },
+ "25093655": {
+  "title": "WDJ223900.68+665500.58: a calcium-polluted white dwarf with a 2015 obscuration event in Gaia DR4 (code and data)",
+  "creators": [
+   "Chawla, Sehaj Hitesh"
+  ],
+  "publication_date": "2026-12-11",
+  "version": "v1.1.0",
+  "files": [
+   [
+    "sehajchawla/wdj2239-calcium-white-dwarf-v1.1.0.zip",
+    16202067,
+    "OK"
+   ]
+  ]
+ },
+ "24954351": {
+  "title": "A five-year disappearance of the red dwarf Gaia DR4 3005677354228593024",
+  "creators": [
+   "Flanagan, Raymond"
+  ],
+  "publication_date": "2026-12-07",
+  "version": null,
+  "files": [
+   [
+    "note.pdf",
+    96772,
+    "OK"
+   ],
+   [
+    "figure1.png",
+    71613,
+    "OK"
+   ],
+   [
+    "photometry.csv",
+    6704,
+    "OK"
+   ]
+  ]
+ },
+ "25013404": {
+  "title": "Gaia19bba (Gaia DR4 5904192864956079872): a dusty star in a bright state for years, and at least once before",
+  "creators": [
+   "Flanagan, Raymond"
+  ],
+  "publication_date": "2026-12-09",
+  "version": null,
+  "files": [
+   [
+    "figure1.png",
+    136753,
+    "OK"
+   ],
+   [
+    "note.pdf",
+    159718,
+    "OK"
+   ],
+   [
+    "photometry.csv",
+    6884,
+    "OK"
+   ]
+  ]
+ },
+ "24836233": {
+  "title": "A deep, year-long, nearly grey fading of the giant star Gaia DR3 5272719079135450880 in 2014\u20132015 and a possible earlier event in 1934\u20131935",
+  "creators": [
+   "Branthin, Jesse"
+  ],
+  "publication_date": "2026-12-04",
+  "version": null,
+  "files": [
+   [
+    "A_asassn_skypatrol.csv",
+    1093709,
+    "OK"
+   ],
+   [
+    "A_wise_epochs.csv",
+    65998,
+    "OK"
+   ],
+   [
+    "A_dasch_comparison_stars.csv",
+    925,
+    "OK"
+   ],
+   [
+    "A_gaia_dr4_epochs.csv",
+    5654,
+    "OK"
+   ],
+   [
+    "A_ucac_1998_check.csv",
+    677,
+    "OK"
+   ],
+   [
+    "A_dasch_plates.csv",
+    177653,
+    "OK"
+   ],
+   [
+    "A_fading_vs_wavelength_2015jan.csv",
+    329,
+    "OK"
+   ],
+   [
+    "A_applause_plates.csv",
+    405,
+    "OK"
+   ],
+   [
+    "A_dasch_comparison_summary.csv",
+    442,
+    "OK"
+   ],
+   [
+    "Branthin_2026_GaiaDR3_5272719079135450880_v3.pdf",
+    675767,
+    "OK"
+   ],
+   [
+    "A_skymapper_epochs.csv",
+    3519,
+    "OK"
+   ]
+  ]
+ },
+ "24845834": {
+  "title": "Data and summary script for \"A Five-Year, Six-Magnitude Optical and Mid-Infrared Dimming Event in the Late-K Dwarf Gaia DR4 3005677354228593024\"",
+  "creators": [
+   "Taubenheim, Will"
+  ],
+  "publication_date": "2026-12-04",
+  "version": "1.0.0",
+  "files": [
+   [
+    "gaia_dr4_3005677354228593024_params.json",
+    1803,
+    "OK"
+   ],
+   [
+    "reproduce_summary.py",
+    2034,
+    "OK"
+   ],
+   [
+    "gaia_dr4_3005677354228593024_lightcurve.csv",
+    9081,
+    "OK"
+   ],
+   [
+    "fig1_ysod_deep_fade.png",
+    472215,
+    "OK"
+   ],
+   [
+    "README.md",
+    1455,
+    "OK"
+   ],
+   [
+    "fig1_ysod_deep_fade.pdf",
+    66129,
+    "OK"
+   ]
+  ]
+ },
+ "24761297": {
+  "title": "Gaia DR4 Characterization of the Variable Extreme-Dust K5 Dwarf Gaia DR3 5628404318169472 (AllWISE J025411.56+055258.2)",
+  "creators": [
+   "Bulutoglulari, Mustafa"
+  ],
+  "publication_date": "2026-12-02",
+  "version": "1.0",
+  "files": [
+   [
+    "ulker22-gaia-dr4-5628404318169472_zenodo_upload.zip",
+    3540320,
+    "OK"
+   ],
+   [
+    "ULKER22_TechNote1.pdf",
+    1286537,
+    "OK"
+   ]
+  ]
+ },
+ "24878053": {
+  "title": "Optical fading of white dwarfs in Gaia DR4: light curves, image measurements, reduction scripts, and prior-report searches",
+  "creators": [
+   "Vander Galien, Craig"
+  ],
+  "publication_date": "2026-12-06",
+  "version": "1.0.1",
+  "files": [
+   [
+    "CraigVG/wd-fading-gaia-dr4-v1.0.1.zip",
+    14172273,
+    "OK"
+   ]
+  ]
+ },
+ "24958492": {
+  "title": "A Months-long Dimming of the White Dwarf Candidate GALEX J235203.2\u2212545859 in 2018",
+  "creators": [
+   "Ortiz Diez, Matias"
+  ],
+  "publication_date": "2026-12-08",
+  "version": null,
+  "files": [
+   [
+    "J2352_release_2026-12-09.zip",
+    1036496,
+    "OK"
+   ]
+  ]
+ },
+ "24988797": {
+  "title": "Spatial\u2013Energetic Constraints on Anomalous Circumstellar Optical Scatterers Using Gaia DR4 Epoch Astrometry and Multiwavelength Observations: Theoretical Framework, Feasibility Analysis, and Preregistered Search Design",
+  "creators": [
+   "Siraji, Siam"
+  ],
+  "publication_date": "2026-12-08",
+  "version": null,
+  "files": [
+   [
+    "Siraji-2026-Spatial-Energetic-Constraints-Anomalous-Circumstellar-Optical-Scatterers-Gaia-DR4.pdf",
+    1256698,
+    "OK"
+   ]
+  ]
+ },
+ "25056783": {
+  "title": "New eclipsing binaries from Gaia DR4 epoch photometry, validated with ZTF and TESS: tables, validation files and code",
+  "creators": [
+   "Barbhuiya, Imran Hussain"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "1.1",
+  "files": [
+   [
+    "gaia-var-oejv-deposit.zip",
+    2998775,
+    "OK"
+   ],
+   [
+    "README.md",
+    30305,
+    "OK"
+   ]
+  ]
+ },
+ "25069167": {
+  "title": "Hunting the Alien Starmind: a search for Dyson-swarm waste heat within 100 pc",
+  "creators": [
+   "Jewiss, James"
+  ],
+  "publication_date": "2026-12-10",
+  "version": "v1.0.1",
+  "files": [
+   [
+    "eethon88/alien-starmind-search-v1.0.1.zip",
+    2042410,
+    "OK"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+rank,dataset,n,best_period_d,ls_power,dr4_rot_period_d,power_at_dr4_period,note
+1,ZTF_forced_r_detrended,65,0.50711,0.3189,31.663,,52-frame forced r; sidereal half-day alias
+4,Gaia_DR4_G,120,2.16397,0.281,2.774,,Weak aliased Gaia peak
+2,ASASSN_g,2603,500.0,0.0526,,,Aperiodic dipper
+3,ASASSN_g,362,385.6718,0.2923,,,Secular blackout decline
+1,ZTF_SNAD_r_60d_detrended,2554,18.2606,0.044,31.663,0.0007,Refutes DR4 vari_rotation_modulation P=31.663d
+1,Gaia_DR4_G_ON_lt2700d,68,30.8495,0.6939,31.663,0.455,~half 63d Gaia precession alias
+4,ASASSN_g_flux_out_of_dip,5118,91.7404,0.0912,2.774,0.0002,Refutes DR4 vari_rotation_modulation P=2.774d

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite it as below."
+title: "Gaia DR4 'On/Off' and high-latitude dusty dippers: an all-sky search and one new candidate (release v3.2)"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "3.2.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/rpinho/on-off-stars-2026"
+keywords:
+  - Gaia DR4
+  - dipper stars
+  - variable stars
+  - circumstellar dust
+  - cataclysmic variables
+abstract: >-
+  An all-sky search of 403,061,676 Gaia DR4 variability summaries for deep, long-lived dimming, with
+  multi-survey vetting and a prior-art audit. One new candidate, Gaia DR4 5362426995896831104, dims by up to
+  1.3 mag at ~0.7 kpc above the Galactic plane; it is either a dust-dimmed star or a low-state cataclysmic
+  variable. Other survivors are credited to earlier work (Frostbyrne 2026; Patel 2026; others).
+  Text and figures are CC-BY-4.0 (LICENSE-docs).

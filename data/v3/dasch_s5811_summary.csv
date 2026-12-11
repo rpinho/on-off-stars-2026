@@ -1,0 +1,3 @@
+target,refcat,n_refcat,nearest_ref,nearest_sep_arcsec,ref_stdmag,status,target_refmag,n_ctrl,n_plates,n_deep,n_det,n_det_deep,ctrl_det_frac_same_deep_plates
+s5811,apass,3446,S213203343024,2.51,18.260000228881836,OK,18.260000228881836,4,3419,0,6,0,
+s5811,atlas,7790,ATLAS2_036852295,1.65,18.469999313354492,OK,18.469999313354492,4,3210,0,4,0,

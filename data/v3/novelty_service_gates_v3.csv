@@ -1,0 +1,17 @@
+utc,service,positive_control_ok,detail
+2026-12-11T20:24:26Z,SIMBAD_CfA_TAP_cone,True,OK; rows=1
+2026-12-11T20:25:51Z,VSX_B/vsx/vsx,False,ERR_ReadTimeout
+2026-12-11T20:26:34Z,ASASSN_II/366/catv2021,False,"first-row control at 332.84103,-29.16240: ERR_MALFORMED_NO_HEADER, rows=None,  "
+2026-12-11T20:28:43Z,Chen2020_J/ApJS/249/18/table3,False,"first-row control at 0.00026,+58.55756: ERR_ReadTimeout, rows=None,  "
+2026-12-11T20:29:36Z,Chen2020_J/ApJS/249/18/table2,False,malformed first-row reply IndexError
+2026-12-11T20:29:50Z,ATLAS_Heinze2018_J/AJ/156/241/table4,False,malformed first-row reply IndexError
+2026-12-11T20:31:15Z,Marton2016_J/MNRAS/458/3479/clasi-ii,False,ERR_ReadTimeout
+2026-12-11T20:31:48Z,Marton2016_J/MNRAS/458/3479/clasiii,True,"first-row control at 103.81892,-0.51080: OK, rows=1, J065516.54-003038.8 "
+2026-12-11T20:32:16Z,Gaia_DR4_science_alerts,True,"OK; rows=2 [{'source_id': 387544008745199360, 'name': 'Gaia19cyj'}, {'source_id': 2032454944878107008, 'name': 'Gaia16aye'}]"
+2026-12-11T20:32:45Z,archive_zenodo_24912343,True,from archive_scan_status.csv
+2026-12-11T20:32:45Z,archive_zenodo_25029512,True,from archive_scan_status.csv
+2026-12-11T20:32:45Z,archive_zenodo_24943347,True,from archive_scan_status.csv
+2026-12-11T20:32:45Z,archive_zenodo_extended,True,from archive_scan_status.csv
+2026-12-11T20:32:45Z,archive_skydex,True,from archive_scan_status.csv
+2026-12-11T20:32:45Z,archive_github_landscape,True,141 repos found by unauthenticated repo search; 9 not fully scanned (Ashok93/gaia-dr4-research PARTIAL (1 unreadable members); CalebLammers/GaiaForecasts UNVERIFIED (repo too large: 449101 KB); IvS-KULeuven/gdor_catalogue_gaia_dr4 PARTIAL (60 unreadable members); RajveerKapoor/aliens UNVERIFIED (rep
+2026-12-11T20:32:47Z,Zenodo_search_api,True,OK; control query for Rank 2 must return record 25029512

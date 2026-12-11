@@ -1,0 +1,35 @@
+service,query,status,result
+SIMBAD_35as,"cone 35""",OK,"Gaia DR3 5811690505027078400 [PM*] nbref=1 @0.0""; Gaia DR3 5811690505026748928 [PM*] nbref=1 @18.5"""
+SIMBAD_60as,"cone 60""",OK,"Gaia DR3 5811690505027078400 [PM*] nbref=1 @0.0""; Gaia DR3 5811690505026748928 [PM*] nbref=1 @18.5""; 2MASS J17150749-6802508 [LP?] nbref=1 @57.5"""
+SIMBAD_ident_GaiaDR3,Gaia DR3 5811690505027078400,OK,"[{'main_id': 'Gaia DR3 5811690505027078400', 'otype': 'PM*'}]"
+VizieR_all_catalogues_3as,query_region,UNVERIFIED (HTTPError: 404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable),
+VizieR_VSX_60as,B/vsx/vsx,OK,"[{'_r': '18.46', 'Name': 'Gaia DR3 5811690505026748928', 'Type': 'ROT', 'max': '12.930', 'min': '12.960', 'Period': '8.779800000000'}, {'_r': '55.53', 'Name': 'Gaia DR3 5811691982495505280', 'Type': 'RS', 'max': '15.220', 'min': '15.450', 'Period': ''}, {'_r': '57.51', 'Name': 'ASASSN-V J171507.49-680250.9', 'Type': 'L', 'max': '13.300', 'min': '13.660', 'Period': ''}]"
+VizieR_ASASSN_II366_30as,II/366/catv2021,UNVERIFIED (ERR_MALFORMED_NO_HEADER),
+VizieR_Chen2020_t2_variables_15as,J/ApJS/249/18/table2,OK,0 rows
+VizieR_Chen2020_t3_suspected_15as,J/ApJS/249/18/table3,OK,0 rows
+VizieR_ATLAS_Heinze2018_15as,J/AJ/156/241/table4,UNVERIFIED (ERR_MALFORMED_NO_HEADER),
+VizieR_Marton2016_ClassI_II_15as,J/MNRAS/458/3479/clasi-ii,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+VizieR_Marton2016_ClassIII_15as,J/MNRAS/458/3479/clasiii,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+Gaia_DR4_science_alerts_id,5811690505027078400,OK,0 rows
+GSA_alerts_index_30as,alerts.csv,UNVERIFIED (ERR_ConnectTimeout),
+ALeRCE_objects_5as,"cone 5""",OK,0 objects
+Zenodo_search,5811690505027078400,OK,0 hits
+Zenodo_search,Gaia DR3 5811690505027078400,OK,0 hits
+Zenodo_search,Gaia DR4 5811690505027078400,OK,0 hits
+Zenodo_search,258.800 -68.062,OK,0 hits
+Zenodo_search,J171512,OK,0 hits
+Zenodo_search,17:15:12 -68:03:43,OK,0 hits
+arXiv_api_metadata,5811690505027078400,OK,0 entries
+OpenAlex,5811690505027078400,UNVERIFIED (gate failed),
+GitHub_code_search,5811690505027078400,UNVERIFIED (ERR_HTTP_401),
+GitHub_repositories_search,5811690505027078400,OK,total_count=0 
+GitHub_issues_search,5811690505027078400,OK,total_count=0 
+GitHub_commits_search,5811690505027078400,OK,total_count=0 
+TNS_search,https://www.wis-tns.org/api/get/search,UNVERIFIED (ERR_HTTP_401),
+ADS_search,https://api.adsabs.harvard.edu/v1/search/query?q=5811690505027078400,UNVERIFIED (ERR_HTTP_401),
+Lasair_cone,https://lasair-ztf.lsst.ac.uk/api/cone/,UNVERIFIED (ERR_HTTP_401),
+archive_zenodo_24912343,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25029512,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24943347,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_skydex,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+github_landscape_repo_scan,134 public Gaia-DR4 repos (unauthenticated repo search + codeload),PARTIAL (8 repos not fully verified),4 repos / 11 id/position hits: github:Ryze-ai/gaia-dr4-allsky-variable-discovery:gaia-dr4-allsky-variable-discovery-HEAD/results/allsky_dr4/allsky_clean_unclassified_catalog.csv [bulk_list_gt1000rows]; github:Ryze-ai/gaia-dr4-allsky-variable-discovery:gaia-dr4-allsky-variable-discovery-HEAD/results/allsky_dr4/allsky_crossmatched_catalog.csv [bulk_list_gt1000rows]; github:Ryze-ai/gaia-dr4-allsky-variable-discovery:gaia-dr4-allsky-variable-discovery-HEAD/results/allsky_dr4/allsky_pass1b_spurious_clean.csv [other]; github:antoine-olivier/gaia-dr4:gaia-dr4-HEAD/runs/2026-12-03-colab-replication/paires_independantes.csv [other]; github:antoine-olivier/gaia-dr4:gaia-dr4-HEAD/runs/2026-12-03-execution/pieces/paires_finales.csv [other]; github:luhne-1/gaia-dr4-wide-binaries-ccg:gaia-dr4-wide-binaries-ccg-HEAD/gaia_dr4_ctrl_2k7k_08.csv [other]; github:slopdealer/space-dealer-dr4-extreme-dippers-and-ultracool-flares:space-dealer-dr4-extreme-dippers-and-ultracool-flares-HEAD/tables/as038_extreme_vari_enriched_240.csv [other]

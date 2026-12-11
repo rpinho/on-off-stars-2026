@@ -1,0 +1,65 @@
+service,query,status,result
+SIMBAD_35as,"cone 35""",OK,"2MASS J03292421-3514293 [Em*] nbref=10 @0.0"""
+SIMBAD_60as,"cone 60""",OK,"2MASS J03292421-3514293 [Em*] nbref=10 @0.0"""
+SIMBAD_ident_GaiaDR3,Gaia DR3 4860968432844716544,OK,"[{'main_id': '2MASS J03292421-3514293', 'otype': 'Em*'}]"
+VizieR_all_catalogues_3as,query_region,UNVERIFIED (HTTPError: 404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable),
+VizieR_VSX_60as,B/vsx/vsx,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+VizieR_ASASSN_II366_30as,II/366/catv2021,UNVERIFIED (ERR_ReadTimeout),
+VizieR_Chen2020_t2_variables_15as,J/ApJS/249/18/table2,UNVERIFIED (ERR_ReadTimeout),
+VizieR_Chen2020_t3_suspected_15as,J/ApJS/249/18/table3,UNVERIFIED (ERR_ReadTimeout),
+VizieR_ATLAS_Heinze2018_15as,J/AJ/156/241/table4,UNVERIFIED (ERR_ReadTimeout),
+VizieR_Marton2016_ClassI_II_15as,J/MNRAS/458/3479/clasi-ii,OK,"[{'_r': '0.420', 'Name': 'J032924.25-351429.3', 'tau': '0.0000008'}]"
+VizieR_Marton2016_ClassIII_15as,J/MNRAS/458/3479/clasiii,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+Gaia_DR4_science_alerts_id,4860968432844716544,OK,0 rows
+GSA_alerts_index_30as,alerts.csv,UNVERIFIED (ERR_ConnectTimeout),
+ALeRCE_objects_5as,"cone 5""",OK,0 objects
+Zenodo_search,4860968432844716544,OK,0 hits
+Zenodo_search,Gaia DR3 4860968432844716544,OK,0 hits
+Zenodo_search,Gaia DR4 4860968432844716544,OK,0 hits
+Zenodo_search,J032924.25-351429.3,OK,0 hits
+Zenodo_search,52.351 -35.241,OK,0 hits
+Zenodo_search,J032924,OK,0 hits
+Zenodo_search,03:29:24 -35:14:29,OK,0 hits
+arXiv_api_metadata,4860968432844716544,OK,0 entries
+arXiv_api_metadata,J032924.25-351429.3,OK,0 entries
+OpenAlex,4860968432844716544,UNVERIFIED (gate failed),
+OpenAlex,J032924.25-351429.3,UNVERIFIED (gate failed),
+GitHub_code_search,4860968432844716544,UNVERIFIED (ERR_HTTP_401),
+GitHub_repositories_search,4860968432844716544,OK,total_count=0 
+GitHub_issues_search,4860968432844716544,OK,total_count=0 
+GitHub_commits_search,4860968432844716544,OK,total_count=0 
+TNS_search,https://www.wis-tns.org/api/get/search,UNVERIFIED (ERR_HTTP_401),
+ADS_search,https://api.adsabs.harvard.edu/v1/search/query?q=4860968432844716544,UNVERIFIED (ERR_HTTP_401),
+Lasair_cone,https://lasair-ztf.lsst.ac.uk/api/cone/,UNVERIFIED (ERR_HTTP_401),
+archive_zenodo_24912343,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25029512,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24943347,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25011692,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25037381,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25089050,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25089070,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25082061,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25082098,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25089233,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25017476,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25062458,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_23848518,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25015554,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25040263,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25039704,"id/DR3 id/15"" position/coord strings",OK,2 id/position hits: GaiaDR4_1768914166695591296/data/red_blue_controls_table.csv [control_or_comparison]; GaiaDR4_1768914166695591296/data/red_blue_controls_table.csv [control_or_comparison]
+archive_zenodo_25040016,"id/DR3 id/15"" position/coord strings",OK,2 id/position hits: GaiaDR4_6308812594204740352/data/red_blue_controls_table.csv [control_or_comparison]; GaiaDR4_6308812594204740352/data/red_blue_controls_table.csv [control_or_comparison]
+archive_zenodo_25091968,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25093655,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24954351,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25013404,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24836233,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24845834,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24761297,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24878053,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24958492,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24988797,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25056783,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25069167,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_extended,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_skydex,"id/DR3 id/15"" position/coord strings",OK,4 id/position hits: skydex-main/findings/code/gaia-dr4-1768914166695591296/red_blue_controls_table.csv [control_or_comparison]; skydex-main/findings/code/gaia-dr4-1768914166695591296/red_blue_controls_table.csv [control_or_comparison]; skydex-main/findings/code/gaia-dr4-6308812594204740352/red_blue_controls_table.csv [control_or_comparison]; skydex-main/findings/code/gaia-dr4-6308812594204740352/red_blue_controls_table.csv [control_or_comparison]
+github_landscape_repo_scan,141 public Gaia-DR4 repos (unauthenticated repo search + codeload),PARTIAL (9 repos not fully verified),3 repos / 6 id/position hits: github:Belzedar94/gaia-dr4-1768914166695591296:gaia-dr4-1768914166695591296-HEAD/data/red_blue_controls_table.csv [control_or_comparison]; github:Belzedar94/gaia-dr4-6308812594204740352:gaia-dr4-6308812594204740352-HEAD/data/red_blue_controls_table.csv [control_or_comparison]; github:rpinho/exotic-star-multiples-2026:exotic-star-multiples-2026-HEAD/catalogs/kostov23_triples_263_14.tsv [other]

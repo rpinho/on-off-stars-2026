@@ -1,0 +1,2 @@
+source_id,ra,dec,l,b,parallax,parallax_error,parallax_over_error,tentative_parallax_bias,ruwe,ipd_frac_multi_peak,phot_g_mean_mag,bp_rp,teff,distance_gspphot,ebpminrp,ag,phot_variable_best_class
+5811690505027078400,258.80031161369726,-68.06194617470274,323.7973933067932,-16.702986129801303,8.35440716481312,0.0311591,268.12094,-0.055837151023396814,0.97209036,0,16.357956,2.7216644,3378.9956,118.9571,0.4022,0.678,SOLARLIKE

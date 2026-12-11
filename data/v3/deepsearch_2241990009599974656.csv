@@ -1,0 +1,70 @@
+service,query,status,result
+SIMBAD_35as,"cone 35""",OK,0 objects
+SIMBAD_60as,"cone 60""",OK,0 objects
+SIMBAD_ident_GaiaDR3,Gaia DR3 2241990009599974656,OK,not in SIMBAD
+VizieR_all_catalogues_3as,query_region,UNVERIFIED (HTTPError: 404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable),
+VizieR_VSX_60as,B/vsx/vsx,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+VizieR_ASASSN_II366_30as,II/366/catv2021,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+VizieR_Chen2020_t2_variables_15as,J/ApJS/249/18/table2,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+VizieR_Chen2020_t3_suspected_15as,J/ApJS/249/18/table3,UNVERIFIED (ERR_ReadTimeout),
+VizieR_ATLAS_Heinze2018_15as,J/AJ/156/241/table4,UNVERIFIED (ERR_ReadTimeout),
+VizieR_Marton2016_ClassI_II_15as,J/MNRAS/458/3479/clasi-ii,UNVERIFIED (ERR_ReadTimeout),
+VizieR_Marton2016_ClassIII_15as,J/MNRAS/458/3479/clasiii,UNVERIFIED (ERR_VIZIER_QUERY_STATUS),
+Gaia_DR4_science_alerts_id,2241990009599974656,OK,0 rows
+GSA_alerts_index_30as,alerts.csv,UNVERIFIED (ERR_ConnectTimeout),
+ALeRCE_objects_5as,"cone 5""",OK,"[{'oid': 'ZTF18aavqrur', 'ndet': 3103, 'firstmjd': 58296.322488400154, 'lastmjd': 61075.54865740007, 'class': None, 'classifier': None, 'probability': None, 'meanra': 292.02670593845914, 'meandec': 63.279719023332795}, {'oid': 'ZTF19abaidhx', 'ndet': 164, 'firstmjd': 58627.40964120021, 'lastmjd': 60972.28789350018, 'class': None, 'classifier': None, 'probability': None, 'meanra': 292.0267211310568, 'meandec': 63.279736796086745}]"
+ALeRCE_probabilities_ZTF18aavqrur,ZTF18aavqrur,OK,"{'lc_classifier_BHRF_forced_phot_periodic': 'LPV (0.62)', 'lc_classifier_BHRF_forced_phot_top': 'Stochastic (0.65)', 'lc_classifier_top': 'Stochastic (0.57)', 'stamp_classifier': 'VS (0.55)', 'stamp_classifier_2025_beta': 'VS (0.88)', 'lc_classifier_transient': 'SNII (0.34)', 'LC_classifier_ATAT_forced_phot(beta)': 'LPV (0.88)', 'lc_classifier_BHRF_forced_phot_transient': 'SNIIn (0.30)', 'lc_classifier_BHRF_forced_phot_stochastic': 'YSO (0.48)', 'lc_classifier_periodic': 'CEP (0.21)', 'lc_classifier_stochastic': 'YSO (0.64)', 'lc_classifier': 'LPV (0.45)', 'lc_classifier_BHRF_forced_phot': 'YSO (0.31)', 'LC_classifier_BHRF_forced_phot(beta)': 'CV/Nova (0.14)'}"
+ALeRCE_probabilities_ZTF19abaidhx,ZTF19abaidhx,OK,"{'lc_classifier_periodic': 'LPV (0.76)', 'lc_classifier_BHRF_forced_phot_top': 'Stochastic (0.60)', 'stamp_classifier': 'bogus (0.35)', 'stamp_classifier_2025_beta': 'AGN (0.66)', 'lc_classifier_top': 'Periodic (0.70)', 'lc_classifier_transient': 'SNII (0.32)', 'lc_classifier_BHRF_forced_phot_transient': 'SNIIn (0.26)', 'lc_classifier_BHRF_forced_phot_stochastic': 'YSO (0.44)', 'lc_classifier_stochastic': 'YSO (0.89)', 'lc_classifier_BHRF_forced_phot_periodic': 'CEP (0.30)', 'lc_classifier': 'LPV (0.53)', 'lc_classifier_BHRF_forced_phot': 'YSO (0.26)', 'LC_classifier_ATAT_forced_phot(beta)': 'YSO (0.48)'}"
+Zenodo_search,2241990009599974656,OK,0 hits
+Zenodo_search,Gaia DR3 2241990009599974656,OK,0 hits
+Zenodo_search,Gaia DR4 2241990009599974656,OK,0 hits
+Zenodo_search,ZTF18aavqrur,OK,0 hits
+Zenodo_search,ZTF19abaidhx,OK,0 hits
+Zenodo_search,292.027 63.280,OK,0 hits
+Zenodo_search,J192806,OK,0 hits
+Zenodo_search,19:28:06 +63:16:46,OK,0 hits
+arXiv_api_metadata,2241990009599974656,OK,0 entries
+arXiv_api_metadata,ZTF18aavqrur,OK,0 entries
+arXiv_api_metadata,ZTF19abaidhx,OK,0 entries
+OpenAlex,2241990009599974656,UNVERIFIED (gate failed),
+OpenAlex,ZTF18aavqrur,UNVERIFIED (gate failed),
+OpenAlex,ZTF19abaidhx,UNVERIFIED (gate failed),
+GitHub_code_search,2241990009599974656,UNVERIFIED (ERR_HTTP_401),
+GitHub_repositories_search,2241990009599974656,OK,total_count=0 
+GitHub_issues_search,2241990009599974656,OK,total_count=0 
+GitHub_commits_search,2241990009599974656,OK,total_count=1 https://github.com/Frostbyrne/gaia-dr4-fading-stars/commit/c59ba8a06939fce4fb27e2d48d917e4065d94f05
+TNS_search,https://www.wis-tns.org/api/get/search,UNVERIFIED (ERR_HTTP_401),
+ADS_search,https://api.adsabs.harvard.edu/v1/search/query?q=2241990009599974656,UNVERIFIED (ERR_HTTP_401),
+Lasair_cone,https://lasair-ztf.lsst.ac.uk/api/cone/,UNVERIFIED (ERR_HTTP_401),
+archive_zenodo_24912343,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25029512,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (2 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24943347,"id/DR3 id/15"" position/coord strings",OK,15 id/position hits: Frostbyrne-gaia-dr4-fading-stars-635e446/OUTREACH.md [subject]; Frostbyrne-gaia-dr4-fading-stars-635e446/README.md [subject]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/all_candidates.csv [listed_table]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/all_candidates.csv [listed_table]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/blind_vetting_comparison.csv [control_or_comparison]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/candidates_pathwayA.txt [bulk_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/extinction_law.csv [curated_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/gold_new_dimming_events.csv [curated_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/gold_new_dimming_events.csv [curated_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/ir_extinction.csv [curated_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/ir_extinction_best.csv [curated_list]; Frostbyrne-gaia-dr4-fading-stars-635e446/catalog/visual_vetting.csv [listed_table]; Frostbyrne-gaia-dr4-fading-stars-635e446/docs/index.html [subject]; Frostbyrne-gaia-dr4-fading-stars-635e446/paper/rnaas.tex [subject]; Frostbyrne-gaia-dr4-fading-stars-635e446/src/make_site.py [other]
+archive_zenodo_25011692,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25037381,"id/DR3 id/15"" position/coord strings",OK,10 id/position hits: Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_clean_unclassified_catalog.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_clean_unclassified_catalog.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_crossmatched_catalog.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_crossmatched_catalog.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_pass1b_spurious_clean.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_pass1b_spurious_clean.csv [bulk_list]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_stage3_forensic_verified.csv [listed_table]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_stage3_forensic_verified.csv [listed_table]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_uncataloged_candidates.csv [listed_table]; Ryze-ai-gaia-dr4-allsky-variable-discovery-e65a585/results/allsky_dr4/allsky_uncataloged_candidates.csv [listed_table]
+archive_zenodo_25089050,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25089070,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25082061,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25082098,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25089233,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25017476,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25062458,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (3 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_23848518,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25015554,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25040263,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25039704,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25040016,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25091968,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25093655,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (2 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24954351,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25013404,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24836233,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24845834,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24761297,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24878053,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (1 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24958492,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_24988797,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25056783,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_25069167,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_zenodo_extended,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (0 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+archive_skydex,"id/DR3 id/15"" position/coord strings",OK,"0 id/position hits (20 coordinate-substring coincidences, all in unrelated numeric columns - see overlap csv)"
+github_landscape_repo_scan,141 public Gaia-DR4 repos (unauthenticated repo search + codeload),PARTIAL (9 repos not fully verified),2 repos / 40 id/position hits: github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/OUTREACH.md [subject]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/README.md [subject]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/all_candidates.csv [listed_table]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/blind_vetting_comparison.csv [control_or_comparison]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/candidates_pathwayA.txt [bulk_list]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/extinction_law.csv [curated_list]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/gold_new_dimming_events.csv [curated_list]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/ir_extinction.csv [curated_list]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/ir_extinction_best.csv [curated_list]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/catalog/visual_vetting.csv [listed_table]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/docs/index.html [subject]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/docs/watch/index.html [subject]; github:Frostbyrne/gaia-dr4-fading-stars:gaia-dr4-fading-stars-HEAD/docs/watch/status
