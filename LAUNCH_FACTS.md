@@ -58,6 +58,7 @@ In an all-sky search of 403 million Gaia DR4 variability summaries, we found one
 
 - Repo: https://github.com/rpinho/on-off-stars-2026
 - DOI: https://doi.org/10.5281/zenodo.25106902 (v3.2; concept DOI 10.5281/zenodo.25106901)
+- Skydex PR: https://github.com/macrogrants/skydex/pull/513 (preview https://skydex.org/pr/513; after merge https://skydex.org/gaia-dr4-5362426995896831104)
 - Prior art: zenodo.org/records/24943347 (Frostbyrne), zenodo.org/records/25029512 (Patel)
 
 ## Media
