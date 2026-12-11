@@ -37,8 +37,8 @@ In an all-sky search of 403 million Gaia DR4 variability summaries, we found one
 - **Rank 2 `6808071240643214976` is Patel's** (Zenodo 25029512). Ours is an independent confirmation.
 - **Rank 5** is in R. Xu / Ryze-ai's curated list (Zenodo 25037381).
 - **`5811690505027078400`**: listed by Popinchalk et al. 2023 (ApJ 945, 114) as a candidate Tucana–Horologium member, by Gaia DPAC, and by S. Russell / Space Dealer (Zenodo 25082061) and R. Xu / Ryze-ai.
-- **Positive control `728670102601913728`**: Frostbyrne; David J. Alba (@noemascope; Zenodo 25015554) and the `Belzedar94` community repo, whose DASCH plate method we adopted; V. Mathur (Zenodo 25104243) with C. Buccellato, J. Wolk and D. Manastireanu.
-- **Other controls**: `420785…` (Frostbyrne; `guillochon`), `571415…` (Jiménez Alba, Zenodo 25040263), `684734…` (J. Apples, Zenodo 24912343), KIC 8462852 (Boyajian et al. 2016), TYC 2505-672-1 (Rodriguez et al. 2016), VVV-WIT-08 (Smith et al. 2021).
+- **Positive control `728670102601913728`**: Frostbyrne; David J. Alba (@noemascope; Zenodo 25015554) and the `Belzedar94` community repo, whose DASCH plate method we adopted; David Jiménez Alba's Skydex entry; V. Mathur (Zenodo 25104243) with C. Buccellato, J. Wolk and D. Manastireanu.
+- **Other controls**: `420785…` (Joshua Wolk on Skydex first, 2026-12-02; Frostbyrne; `guillochon`), `571415…` (Jiménez Alba, Zenodo 25040263), `684734…` (Rhys Sullivan on Skydex; J. Apples, Zenodo 24912343), KIC 8462852 (Boyajian et al. 2016), TYC 2505-672-1 (Rodriguez et al. 2016), VVV-WIT-08 (Smith et al. 2021).
 - **Same-day independent census**: V. Mathur, Zenodo 25104247 (it does not include our star).
 - Olof Lindh (@lindh) posted `2536139400439072384` the same day; it is not in our sweep.
 

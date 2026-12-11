@@ -18,7 +18,7 @@ We swept all `1,788 / 1,788` Gaia DR4 `VariSummary` shards on the ESA CDN (`403,
 | `5830729339150263040`, `5872697663637652864` (Ranks 5, 6) | Supplementary, Gaia-only, unconfirmed (blended). Rank 5 is in R. Xu / Ryze-ai's curated `allsky_gold_and_silver_discoveries.csv` (prior art). Both appear in Frostbyrne's bulk lists. | R. Xu / Ryze-ai (`gaia-dr4-allsky-variable-discovery`, Zenodo 25037381, Rank 5); Frostbyrne (bulk lists) |
 | `5823009702380708864` (Rank 7) | Excluded: median $\|Z\|$ < 350 pc. | Skydex `twin_comparison.csv`; Frostbyrne bulk list |
 | `728670102601913728` | Our positive control (recovered 1/1), **not ours**. | Frostbyrne (2026); David J. Alba (@noemascope; Jiménez Alba 2026, Zenodo 25015554) and community repo `Belzedar94/gaia-dr4-728670102601913728` (DASCH plates show dimming already in 1935); Mathur (2026, Zenodo 25104243), which credits C. Buccellato, J. Wolk and D. Manastireanu and predicts the next dips near 2027 February 23 or March 12 (±16 d); Patel (2026) list. A 108.6-d dust-cloud model by @vibecadding, with a test on 2026-12-28 ± 6 d, is from X posts and not in the repository. |
-| `420785642573832576`, `5714152755501738368`, `6847340813826419200`, KIC 8462852, TYC 2505-672-1, VVV-WIT-08 | Additional positive controls (Fig. 2, `positive_controls_gaia.csv`), **not ours**. | `420785…`: Frostbyrne README highlight (2026-12-07) and `guillochon/gaia-eclipse-420`. `571415…`: Jiménez Alba (2026), Zenodo 25040263. `684734…`: J. Apples, Zenodo 24912343. KIC 8462852: Boyajian et al. (2016). TYC 2505-672-1: Rodriguez et al. (2016). VVV-WIT-08: Smith et al. (2021) |
+| `420785642573832576`, `5714152755501738368`, `6847340813826419200`, KIC 8462852, TYC 2505-672-1, VVV-WIT-08 | Additional positive controls (Fig. 2, `positive_controls_gaia.csv`), **not ours**. | `420785…`: first reported by Joshua Wolk on Skydex (`gaia-blackout-420`, 2026-12-02); also Frostbyrne README highlight (2026-12-07) and `guillochon/gaia-eclipse-420`. `571415…`: David Jiménez Alba (Skydex, Zenodo 25040263). `684734…`: Rhys Sullivan on Skydex (2026-12-03); J. Apples, Zenodo 24912343. KIC 8462852: Boyajian et al. (2016). TYC 2505-672-1: Rodriguez et al. (2016). VVV-WIT-08: Smith et al. (2021) |
 | `2536139400439072384` (Olof Lindh, @lindh, 2026-12-11) | **Not in our sweep.** It is absent from our 12,914 raw hits and from every later stage, so there is no overlap. It is already in Frostbyrne's catalogue and Ryze-ai's bulk list. | Olof Lindh; Frostbyrne; Jewiss (per Lindh) |
 
 **Contemporaneous work.** V. Mathur posted an independent census of all 403M `VariSummary` rows (Zenodo 25104247) and a study of `728670…` (Zenodo 25104243) at 20:01Z on 2026-12-11, after our archive scan. Neither mentions Rank 4, `5811…` or any of Ranks 1–7.
@@ -363,7 +363,7 @@ Unchanged and reproduced exactly by the referee.
 
 ### 6.2 Positive controls
 
-`728670102601913728` is recovered on the strict path (1/1, 95% lower bound 2.5%). It is prior work by Frostbyrne, Jiménez Alba (Zenodo 25015554) and the Belzedar94 community, and by Patel, and is listed here only as a control. The other positive controls in `positive_controls_gaia.csv` and Fig. 2 are also others' work: `420785642573832576` (Frostbyrne README highlight, 2026-12-07; `guillochon/gaia-eclipse-420`) and `5714152755501738368` (Jiménez Alba, Zenodo 25040263), `6847340813826419200` (J. Apples, Zenodo 24912343), KIC 8462852 (Boyajian et al. 2016, MNRAS 457, 3988), TYC 2505-672-1 (Rodriguez et al. 2016, AJ 151, 123) and VVV-WIT-08 (Smith et al. 2021, MNRAS 505, 1992).
+`728670102601913728` is recovered on the strict path (1/1, 95% lower bound 2.5%). It is prior work by Frostbyrne, Jiménez Alba (Zenodo 25015554) and the Belzedar94 community, and by Patel, and is listed here only as a control. The other positive controls in `positive_controls_gaia.csv` and Fig. 2 are also others' work: `420785642573832576` (first reported by Joshua Wolk on Skydex, `gaia-blackout-420`, 2026-12-02; Frostbyrne README highlight, 2026-12-07; `guillochon/gaia-eclipse-420`) and `5714152755501738368` (Jiménez Alba, Zenodo 25040263), `6847340813826419200` (Rhys Sullivan on Skydex, 2026-12-03; J. Apples, Zenodo 24912343), KIC 8462852 (Boyajian et al. 2016, MNRAS 457, 3988), TYC 2505-672-1 (Rodriguez et al. 2016, AJ 151, 123) and VVV-WIT-08 (Smith et al. 2021, MNRAS 505, 1992).
 
 ### 6.3 Morphology + BP/RP-sync completeness (renamed from "full-pipeline injection")
 
@@ -433,7 +433,8 @@ Two v2 tables with no generating script (`allwise_cutout_stats.csv`, `twomass_ne
 - David J. Alba (@noemascope), @vibecadding and the contributors to `Belzedar94/gaia-dr4-728670102601913728`, for the DASCH method and the 728670 work
 - Olof Lindh (@lindh)
 - Jiménez Alba (Zenodo 25015554, 25040263), for the 728670 and 571415 work used as positive controls
-- guillochon (`gaia-eclipse-420`), for work on the 420785 control
+- Joshua Wolk (Skydex `gaia-blackout-420`) and guillochon (`gaia-eclipse-420`), for the 420785 control
+- Rhys Sullivan (Skydex), for `684734…`
 - S. Russell / Space Dealer (AS-038, Zenodo 25082061), R. Xu / Ryze-ai (Zenodo 25037381; lists Rank 5 as a discovery, Rank 1 in its stage-3 table), `luhne-1` and `antoine-olivier`, for public tables
 - the Skydex maintainers
 
