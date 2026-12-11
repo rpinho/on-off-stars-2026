@@ -56,8 +56,8 @@ In an all-sky search of 403 million Gaia DR4 variability summaries, we found one
 
 ## Links
 
-- Repo: pending (planned `github.com/rpinho/on-off-stars-2026`)
-- DOI: pending (Zenodo, not yet minted)
+- Repo: https://github.com/rpinho/on-off-stars-2026
+- DOI: https://doi.org/10.5281/zenodo.25106902 (v3.2; concept DOI 10.5281/zenodo.25106901)
 - Prior art: zenodo.org/records/24943347 (Frostbyrne), zenodo.org/records/25029512 (Patel)
 
 ## Media
