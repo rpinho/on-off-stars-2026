@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this release, please cite it as below."
-title: "Gaia DR4 'On/Off' and high-latitude dusty dippers: an all-sky search and one new candidate (release v3.2)"
+title: "Gaia DR4 'On/Off' and high-latitude dusty dippers: an all-sky search and one new candidate (release v3.2.1)"
 type: software
 authors:
   - family-names: Pinho
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
-version: "3.2.0"
+version: "3.2.1"
 date-released: "2026-12-11"
 license: MIT
 doi: "10.5281/zenodo.25106902"

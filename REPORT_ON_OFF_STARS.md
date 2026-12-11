@@ -1,6 +1,6 @@
 # Gaia DR4 'On/Off' and High-Latitude Dusty Dippers: an all-sky search, one new lead candidate, and credit to earlier work
 
-Revision v3.2 (2026-12-11). It answers referee rounds R4–R6 and adds the prior art posted on 2026-12-11. R6 was the final blind round; its remaining points are stated as limitations (README, §7). Earlier wording is kept only where it still holds.
+Revision v3.2.1 (2026-12-11; v3.2.1 adds credit to Joshua Wolk and Rhys Sullivan for two positive controls). It answers referee rounds R4–R6 and adds the prior art posted on 2026-12-11. R6 was the final blind round; its remaining points are stated as limitations (README, §7). Earlier wording is kept only where it still holds.
 
 ## Executive Summary
 
