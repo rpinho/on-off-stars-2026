@@ -36,6 +36,10 @@ An all-sky search of Gaia DR4 `VariSummary` (`1,788 / 1,788` shards, `403,061,67
 - TNS, ADS, Lasair and GitHub code search need keys we did not have, so they are unverified for every object.
 - This report was checked by six rounds of blind referee review (the last on 2026-12-11) but is not peer-reviewed.
 
+## Seed sensitivity
+
+A self-audit of our releases for random numbers reported as data ([agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit)) re-ran the random steps here with three new seeds. The candidate involves no random step, and the dip-injection completeness stays at 0% for 1.0-mag dips and 97–100% at the peak when the injections are re-seeded. Two quoted statistics depend on the seed and are now given as ranges over the four seeds tested (2026-12-12): the r−i colour-change significance is 2.7–6.7σ, not 3.5–6.7σ, and the parity-preserving permutation p is ≤ 4×10⁻⁴, not ≤ 2×10⁻⁴.
+
 ## Contents
 
 - [`REPORT_ON_OFF_STARS.md`](./REPORT_ON_OFF_STARS.md): the full report, including the novelty audit (§2) and the Rank 4 tests (§5.2).

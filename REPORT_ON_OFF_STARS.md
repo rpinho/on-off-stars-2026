@@ -201,7 +201,7 @@ Frostbyrne (2026-12-07, Zenodo 24943347) reported this star first, as a dusty M 
 | Colour | Yearly-median difference 2024−2018 | Paired nights (N = 3–5 per year) | Slope vs r (year-block bootstrap) |
 |---|---|---|---|
 | g−r | +0.50 to +0.54 ± 0.26–0.28 (1.8–2.1σ) | +0.66 to +0.72 ± 0.14–0.15 | OLS +0.23 to +0.26; Theil–Sen +0.18 to +0.21; WLS +0.15 to +0.18 (**40–69% of the M-dwarf ISM ratio** across estimators and calibrations) |
-| r−i | +0.11 to +0.13 ± 0.26 (0.4–0.5σ) | +0.21 ± 0.07 (N = 3) | +0.10 to +0.12 (38–45% of ISM; 3.5–6.7σ from zero depending on estimator) |
+| r−i | +0.11 to +0.13 ± 0.26 (0.4–0.5σ) | +0.21 ± 0.07 (N = 3) | +0.10 to +0.12 (38–45% of ISM; 2.7–6.7σ from zero depending on estimator and bootstrap seed: the low end is a year-block bootstrap over ~7 seasons, 3.5σ at the original seed and 2.7–3.5σ at three others) |
 | Gaia BP−RP | – | – | d(BP−RP)/dG = +0.397, 95% CI [0.295, 0.538] (Theil–Sen) |
 
   **Gaia reference.** For a cool dwarf the ISM ratio is E(BP−RP)/A_G = 0.51–0.53 (Fitzpatrick 1999, R_V = 3.1, Kurucz SED at T_eff = 3,500–3,700 K, A_0 = 0.5–3, via `dustapprox`; `data/v3/r1_gaia_ism_ratio.csv`, [scripts/v3_r1_gaia_ism_ratio.py](./scripts/v3_r1_gaia_ism_ratio.py)). Rank 1's slope is 75–78% of that, with a 95% interval of 56–105% (the `frac_ism` column of `r1_colour_estimators.csv` gives 0.79 because it divides by a generic 0.50), so **the Gaia BP−RP slope is consistent with ISM dust at 95%**.
@@ -268,7 +268,7 @@ Frostbyrne (2026-12-07, Zenodo 24943347) reported this star first, as a dusty M 
 
 **5.2.4 Moderate anticorrelation between IR and optical** (`data/v3/r4_w1_gaia_correlation*.csv`). We report three tests.
 - **ASAS-SN g at each NEOWISE visit** (g band only, N = 12–14 visits, windows of 3–45 d). v3.1 mixed V (2014–17) and g fluxes here; R6 caught it, and the g-only numbers below replace the mixed ones:
-  - raw Spearman ρ = −0.83 to −0.94 (p ≤ 6×10⁻⁴); parity-preserving permutation p ≤ 2×10⁻⁴;
+  - raw Spearman ρ = −0.83 to −0.94 (p ≤ 6×10⁻⁴); parity-preserving permutation p ≤ 4×10⁻⁴ (≤ 2×10⁻⁴ at the original seed, up to 3.5×10⁻⁴ at other seeds);
   - **parity-demeaned** ρ = −0.80 to −0.85 (p ≤ 0.002);
   - **cyclic-shift** test p = 0.14–0.17, which is the floor of that test for 6–7 shifts.
   - The optical also differs by parity in the matched windows (x.5 − x.0 = −0.28 to −0.97 mag), mostly because the January 2021 and 2022 dips fall on x.0 visits.
